@@ -5,7 +5,7 @@ set -e
 W="$(cd "$(dirname "$0")" && pwd)"
 USER="$1"
 TOKEN="$2"
-REPO="${3:-dilantv}"
+REPO="${3:-dilantv.github.io}"
 if [ -z "$USER" ] || [ -z "$TOKEN" ]; then
   echo "usage: bash deploy_gh.sh <pseudo_github> <token> [repo]"; exit 1
 fi
@@ -35,8 +35,9 @@ curl -s -o /dev/null -w "  pages: %{http_code}\n" -X POST "$API/repos/$USER/$REP
 
 echo "[4/4] terminé"
 echo "=============================="
-echo " Page famille : https://$USER.github.io/$REPO/"
-echo " Découverte   : https://$USER.github.io/$REPO/panel.json"
-echo " APK          : https://$USER.github.io/$REPO/DilanTV.apk"
+if [ "$REPO" = "dilantv.github.io" ]; then BASE="https://$USER.github.io/"; else BASE="https://$USER.github.io/$REPO/"; fi
+echo " Page famille : $BASE"
+echo " Découverte   : ${BASE}panel.json"
+echo " APK          : ${BASE}DilanTV.apk"
 echo "=============================="
 echo " (GitHub peut mettre 1-2 minutes à publier la première fois)"
