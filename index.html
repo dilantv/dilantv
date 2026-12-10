@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilan TV — Direct • Films • Séries</title>
+<meta name="description" content="Application IPTV de la famille : plus de 5 000 chaînes en direct, 9 700 films et 2 800 séries. Télécharge l'APK, installé en 1 minute, aucun compte à créer.">
+<link rel="icon" href="app-icon.png">
+<meta name="theme-color" content="#7c4dff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Dilan TV">
+<meta property="og:title" content="Dilan TV — Direct • Films • Séries">
+<meta property="og:description" content="Plus de 5 000 chaînes en direct, 9 700 films et 2 800 séries. Télécharge l'APK et installe l'application en 1 minute — aucun compte à créer.">
+<meta property="og:url" content="PANEL_URL_PLACEHOLDER/og.jpg">
+<meta property="og:image" content="PANEL_URL_PLACEHOLDER/og.jpg">
+<meta property="og:image:secure_url" content="PANEL_URL_PLACEHOLDER/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dilan TV — bébé mordant la TV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dilan TV — Direct • Films • Séries">
+<meta name="twitter:description" content="Plus de 5 000 chaînes, 9 700 films et 2 800 séries. Télécharge l'APK — installation en 1 minute.">
+<meta name="twitter:image" content="og.jpg">
+<style>
+  :root{
+    --bg:#f4f6ff; --card:#ffffff; --line:#dde4f7; --txt:#11163a; --muted:#6b7396;
+    --a1:#0aa5e0; --a2:#7c4dff; --a3:#e91e8c;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b1226; --card:#161f42; --line:#2b3766; --txt:#f3f6ff; --muted:#9aa6cc;
+           --a1:#20e3ff; --a2:#9b5cff; --a3:#ff4fa3; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+       font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+       padding:28px 16px 60px}
+  .wrap{max-width:900px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:16px;justify-content:center;flex-wrap:wrap}
+  .brand img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(10,20,60,.25)}
+  h1{margin:0;font-size:38px;letter-spacing:.5px;
+     background:linear-gradient(90deg,var(--a1),var(--a2) 55%,var(--a3));
+     -webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{color:var(--muted);margin:6px 0 0;font-size:15px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;
+        padding:22px;margin-top:22px;box-shadow:0 6px 24px rgba(10,20,60,.06)}
+  .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
+  a.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;
+        font-size:18px;color:#fff;padding:16px 26px;border-radius:14px;
+        background:linear-gradient(90deg,var(--a1),var(--a2));box-shadow:0 10px 24px rgba(20,90,255,.28)}
+  a.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line);box-shadow:none;font-weight:600}
+  .meta{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
+  h2{font-size:19px;margin:0 0 12px}
+  ol{margin:0;padding-left:22px}
+  ol li{margin:8px 0}
+  .pill{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:999px;
+        padding:3px 12px;font-size:12px;color:var(--muted)}
+  code{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:13px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.row{grid-template-columns:1fr} h1{font-size:30px}}
+  .foot{text-align:center;color:var(--muted);font-size:12px;margin-top:26px}
+  .kbd{border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:12px;background:var(--bg)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <img src="app-icon.png" alt="Dilan TV">
+    <div>
+      <h1>Dilan TV</h1>
+      <p class="tag">Direct • Films • Séries — l'appli de la famille</p>
+    </div>
+  </div>
+
+  <div class="card" id="sharebox">
+    <h2 style="margin-top:0">Partager l'application</h2>
+    <p class="small">Copie ce lien <b>complet</b> (le lien raccourci n'affiche pas toujours l'aperçu) :</p>
+    <p style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <code id="shareurl" style="flex:1;min-width:240px;word-break:break-all"></code>
+      <button class="btn ghost" type="button" id="copyshare" style="padding:10px 16px;font-size:15px">Copier</button>
+    </p>
+    <p class="small">Aperçu : icône Dilan TV + titre + description. Si l'aperçu n'apparaît pas
+      (ancien cache), envoie le lien avec <code>?v=2</code> à la fin.</p>
+  </div>
+
+  <div class="card">
+    <div class="cta">
+      <a class="btn" href="DilanTV.apk">⬇︎ Télécharger l'application</a>
+      <a class="btn ghost" href="#" id="copy">Copier le lien</a>
+    </div>
+    <p class="meta" id="link"></p>
+    <p class="meta">Android 5.0 et plus — téléphone, tablette, box et TV Android.</p>
+  </div>
+
+  <div class="card">
+    <h2>Installation sur téléphone</h2>
+    <ol>
+      <li>Appuie sur <b>Télécharger l'application</b> ci-dessus.</li>
+      <li>Ouvre le fichier <code>DilanTV.apk</code> téléchargé.</li>
+      <li>Si Android demande : autorise <b>« Installer depuis cette source »</b> (sources inconnues).</li>
+      <li>Appuie sur <b>Installer</b>, puis <b>Ouvrir</b>.</li>
+      <li>C'est fini : l'appli trouve le serveur <b>toute seule</b>, il n'y a <b>aucun compte à saisir</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card" style="border:2px solid var(--a1)">
+    <h2>📺 Installation sur TV — le <b>code</b> à taper</h2>
+    <p>Installe l'appli <b>Downloader</b> (Play Store de la TV), ouvre-la, et tape ce code :</p>
+    <p style="text-align:center;margin:16px 0">
+      <span id="code" style="font-size:26px;font-weight:800;letter-spacing:1px;padding:12px 22px;
+        border-radius:14px;color:#fff;background:linear-gradient(90deg,var(--a1),var(--a2))">ulvis.net/dilantv</span>
+    </p>
+    <p style="text-align:center;color:var(--muted);font-size:14px">
+      APK direct (même chose, sans passer par cette page) : <b id="codeapk">ulvis.net/dilanapk</b></p>
+  </div>
+
+  <div class="card">
+    <h2>Installation sur TV Android / box</h2>
+    <div class="row">
+      <div>
+        <p><span class="pill">Méthode simple</span></p>
+        <ol>
+          <li>Installe l'appli <b>Downloader</b> depuis le Play Store de la TV.</li>
+          <li>Ouvre Downloader et tape le <b>code</b> ci-dessus (ou l'adresse de cette page).</li>
+          <li>Va sur <b>DilanTV.apk</b> puis autorise l'installation.</li>
+        </ol>
+      </div>
+      <div>
+        <p><span class="pill">Par clé USB</span></p>
+        <ol>
+          <li>Télécharge l'APK sur un téléphone/PC.</li>
+          <li>Copie-le sur une clé USB.</li>
+          <li>Branche la clé sur la TV et ouvre l'APK avec un explorateur de fichiers.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Utilisation</h2>
+    <ul>
+      <li>Écran d'accueil : <b>DIRECT</b>, <b>FILMS</b>, <b>SÉRIES</b> (et ⚙ pour le compte, 🌙/☀︎ pour le thème).</li>
+      <li>Dans une liste : <span class="kbd">OK</span> lit la chaîne dans le <b>petit lecteur</b> en haut,
+          <span class="kbd">OK</span> encore passe en <b>plein écran</b>.</li>
+      <li>Séries : choisis la saison (S1, S2…) puis l'épisode.</li>
+      <li>Retour : la <b>flèche</b> en haut à gauche.</li>
+    </ul>
+    <p class="meta">Le service autorise <b>une seule lecture à la fois</b> : si quelqu'un regarde,
+    les autres peuvent installer l'appli mais attendre pour lancer une chaîne.</p>
+  </div>
+
+  <p class="foot">Dilan TV — contenu réservé à la famille. Ne pas partager ce lien publiquement.</p>
+</div>
+
+<script>
+  var here = location.origin + "/";
+  fetch("codes.json").then(function (r) { return r.json(); }).then(function (d) {
+    var c = document.getElementById("code");
+    var a = document.getElementById("codeapk");
+    if (c && d.short) c.textContent = d.short.replace(/^https?:\/\//, "");
+    if (a && d.short_apk) a.textContent = d.short_apk.replace(/^https?:\/\//, "");
+  }).catch(function () {});
+  document.getElementById("link").textContent = here;
+  document.getElementById("url2").textContent = location.host;
+  var su = document.getElementById("shareurl");
+  if (su) su.textContent = here;
+  var cs = document.getElementById("copyshare");
+  if (cs) cs.addEventListener("click", function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(here);
+    cs.textContent = "Copié ✓";
+    setTimeout(function () { cs.textContent = "Copier"; }, 2000);
+  });
+  var c = document.getElementById("copy");
+  c.addEventListener("click", function (e) {
+    e.preventDefault();
+    var t = here + " (APK : " + here + "DilanTV.apk)";
+    if (navigator.clipboard) navigator.clipboard.writeText(t);
+    c.textContent = "Lien copié ✓";
+    setTimeout(function () { c.textContent = "Copier le lien"; }, 2000);
+  });
+</script>
+</body>
+</html>
